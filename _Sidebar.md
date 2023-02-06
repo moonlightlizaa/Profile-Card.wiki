@@ -10,7 +10,7 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [🌷 - Project ... ]()
 <br>
-[🫧 - Analyse]()
+[🫧 - Analyse](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Analyse#analyse)
 <br>
 [🫧 - Ontwerpen]()
 <br>
