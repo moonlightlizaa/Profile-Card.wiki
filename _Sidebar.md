@@ -14,11 +14,11 @@ Ik heb mijn wiki ingedeeld volgens de developers lifecycle:
 <br>
 [🌷 - Ontwerpen](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Ontwerpen)
 <br>
-🫧 - [Bouwen](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Bouwen)
+[🫧 - [Bouwen](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Bouwen)
 <br>
-[🫧 - Integreren](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Integreren)
+[🌷 - Integreren](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Integreren)
 <br>
-[🌷 - Testen](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Testen)
+[🫧 - Testen](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Testen)
 <br>
 
 ***
