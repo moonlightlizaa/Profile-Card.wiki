@@ -7,3 +7,7 @@ Voordat ik kan beginnen met deze opdracht moet ik eerst [Node.js](https://nodejs
 
 <img width="1250" alt="Screenshot 2023-02-06 at 12 23 18 PM" src="https://user-images.githubusercontent.com/106411511/216959296-8eec173b-0e71-42f1-94a2-5727e3b44a06.png">
 
+
+## API 
+
+Ik heb ook mijn informatie voor mijn visitekaartje 
