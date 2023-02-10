@@ -1,6 +1,5 @@
-# Analyse
 
-Tijdens de sprint gaan we werken met API en Node.Js om het visitekaartje van sprint 1 opnieuw te maken en uiteindelijk een hele nieuwe squad page te maken. 
+Tijdens deze sprint gaan we werken met API en Node.Js om het visitekaartje van sprint 1 opnieuw te maken en uiteindelijk een hele nieuwe squad page te maken. 
 
 ## Node.js
 
