@@ -10,4 +10,4 @@ Voordat ik kan beginnen met deze opdracht moet ik eerst [Node.js](https://nodejs
 
 ## API 
 
-Ik heb ook mijn informatie voor mijn visitekaartje 
+Ik heb ook mijn informatie voor mijn visitekaartje aangevuld. 
