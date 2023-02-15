@@ -2,6 +2,8 @@ Ik ben begonnen met het maken van schetsen voor mijn nieuwe ontwerp van mijn vis
 
 ## Schetsen
 
+![Sprint 7 -6](https://user-images.githubusercontent.com/106411511/219012425-54c214fd-e7dc-4455-b0f1-e35e00c828c6.jpg)
+
 ## Figma
 
 
