@@ -1,5 +1,7 @@
 # Testen
 
+Ik heb verschillende testen uitgevoerd op mijn profile card. Hier heb ik mijn bevindingen gedocumenteerd en eventueel ook verwerkt als er iets mis was.
+
 ## Polypane: Responsive
 
 Ik gebruik tijdens het bouwen van mijn website Polypane om te testen hoe het er uitziet op verschillende beeldschermen en apparaten. Op deze manier kan ik bouwen en kijken of alles goed gaat.
