@@ -30,7 +30,7 @@ Ik heb uiteindelijk twee versies gemaakt op Figma.
 ### Figma: Mobile
 <img width="1020" alt="Screenshot 2023-02-15 at 12 15 17 PM" src="https://user-images.githubusercontent.com/106411511/219012627-5a2ade41-6294-41a6-9e34-800988866862.png">
 
-### Figma: Laptop
+### Figma: Tablet en Desktop
 
 <img width="1174" alt="Screenshot 2023-02-15 at 12 15 36 PM" src="https://user-images.githubusercontent.com/106411511/219012706-eb46a6d3-7fc1-439b-873a-96d7849bfadd.png">
 
