@@ -9,7 +9,7 @@ Ik ben begonnen met het maken van schetsen voor mijn nieuwe ontwerp van mijn vis
 <br>
 [Figma: Mobile](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Ontwerpen#figma-mobile)
 <br>
-[Figma: Laptop](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Ontwerpen#figma-laptop)
+[Figma: Tablet en Desktop](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Ontwerpen#figma-tablet-en-desktop)
 
 ## Schetsen
 
