@@ -5,7 +5,10 @@ Hier hou ik mijn bouwfase bij. Ik heb gedocumenteerd hoe ik bepaalde delen van m
 ### Inhoudsopgave
 
 [De Basics🫧🌷](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Bouwen#de-basics)
+<br>
 [Profile Card: Profile avatar, naam en bio 🌷🫧](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Bouwen#profile-card-profile-avatar-naam-en-bio)
+<br>
+[Spotify Playlist 🫧🌷](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Bouwen#spotify-playlist)
 
 
 ## De Basics 
