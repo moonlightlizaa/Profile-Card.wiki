@@ -4,6 +4,8 @@ Hier hou ik mijn bouwfase bij. Ik heb gedocumenteerd hoe ik bepaalde delen van m
 
 ### Inhoudsopgave
 
+[De Basics🫧🌷](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/wiki/Bouwen#de-basics)
+
 ## De Basics 
 
 Ik heb als eerste heb ik [de stappen in de instructies](https://github.com/moonlightlizaa/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#bouwen-1) gevolgd om aan de slag te kunnen. Ik had ook mijn oude profile card even erin geplaatst om te kijken of alles werkte, daarna ging ik aan de slag met het veranderen van mijn design en het gebruiken van de informatie die beschikbaar is over mij in de API. 
