@@ -1,5 +1,7 @@
 # Bouwen
 
+Hier hou ik mijn bouwfase bij. Ik heb gedocumenteerd hoe ik bepaalde delen van mijn nieuwe profile card heb gemaakt !  🌷🌷🌷
+
 ### Inhoudsopgave
 
 ## De Basics 
