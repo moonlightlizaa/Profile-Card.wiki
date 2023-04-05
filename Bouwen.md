@@ -19,6 +19,13 @@ Ik heb als eerste heb ik [de stappen in de instructies](https://github.com/moonl
 
 Deze stappen gingen wel makkelijk na de uitleg tijdens het college. 
 
+### API Gebruiken
+
+Ik heb tijdens de workshop geleerd hoe ik de informatie in de API kan laten zien op mijn pagina. Ik heb als eerste mijn eigen informatie toegevoegd aan de who is API. Daarna heb ik als eerste geprobeerd om mijn avatar te laten zien door `<%= member.avatar%>` te gebruiken. Vervolgens heb ik ook mijn naam en bio kunnen toevoegen. Hierna ben ik verder gegaan met de CSS van mijn kaartje. 
+
+![wiki-bouwen-profile-card](https://user-images.githubusercontent.com/106411511/230052680-4b500121-dd48-447c-b5af-86c7a26b37eb.jpg)
+
+
 
 ## Profile Card: Profile avatar, naam en bio
 
